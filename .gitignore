@@ -1,0 +1,6 @@
+# 不需要同步的内容
+.openclaw/sessions/
+.openclaw/cache/
+.openclaw/vector/
+*.log
+*.tmp
